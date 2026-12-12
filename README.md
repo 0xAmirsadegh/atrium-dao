@@ -110,7 +110,17 @@ forge script script/Deploy.s.sol --rpc-url base_sepolia \
 
 ## Deployments (Base Sepolia)
 
-_Filled in after deployment._
+All contracts are verified on Basescan and Sourcify.
+
+| Contract | Address |
+|---|---|
+| AtriumToken (ATR) | [`0xdB03A6078117bee60F44DAA369AF2EFbe9860466`](https://sepolia.basescan.org/address/0xdB03A6078117bee60F44DAA369AF2EFbe9860466#code) |
+| TimelockController (treasury) | [`0xD2401BBC3768669a40Bb68B928D21463d68D203b`](https://sepolia.basescan.org/address/0xD2401BBC3768669a40Bb68B928D21463d68D203b#code) |
+| AtriumGovernor | [`0x2462CaA5a6d9e0365d30e5cA38e2563134fd3168`](https://sepolia.basescan.org/address/0x2462CaA5a6d9e0365d30e5cA38e2563134fd3168#code) |
+| MerkleAirdrop | [`0x319AA395403FfE1a5bC3031461204e46d7c023a5`](https://sepolia.basescan.org/address/0x319AA395403FfE1a5bC3031461204e46d7c023a5#code) |
+| AtriumFaucet | [`0x9363b3f06f21637e3f6BFb4aD0C7B31A3aff9DB0`](https://sepolia.basescan.org/address/0x9363b3f06f21637e3f6BFb4aD0C7B31A3aff9DB0#code) |
+
+Merkle root: `0xed0da69d71755aa29d7839742051d232ae807f49948b98f1cda2ad9d47b8e2ff` (44 accounts, 97,750 ATR). Claim window closes 90 days after deployment; anything unclaimed can then be swept to the treasury.
 
 ## Security notes
 

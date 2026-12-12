@@ -10,11 +10,11 @@ type Address = `0x${string}`;
 
 /** Base Sepolia deployment (see the README's Deployments table). */
 export const ADDRESSES: Record<"token" | "timelock" | "governor" | "airdrop" | "faucet", Address> = {
-  token: ZERO,
-  timelock: ZERO,
-  governor: ZERO,
-  airdrop: ZERO,
-  faucet: ZERO,
+  token: "0xdB03A6078117bee60F44DAA369AF2EFbe9860466",
+  timelock: "0xD2401BBC3768669a40Bb68B928D21463d68D203b",
+  governor: "0x2462CaA5a6d9e0365d30e5cA38e2563134fd3168",
+  airdrop: "0x319AA395403FfE1a5bC3031461204e46d7c023a5",
+  faucet: "0x9363b3f06f21637e3f6BFb4aD0C7B31A3aff9DB0",
 };
 
 export const DEPLOYED = ADDRESSES.governor !== ZERO;
