@@ -1,5 +1,6 @@
 [
   { "address": "0x038927c2c42A905F71Ad78244dEe42c1af345f72", "amount": "5000", "note": "deployer" },
   { "address": "0xD7b6FBe6c681E5cbb33AD599edcce1ad473690Fc", "amount": "2500", "note": "test wallet" },
-  { "address": "0xA6e488aB6d4F14A2556FD240f90E0EB1dfA6064E", "amount": "2500", "note": "test wallet" }
+  { "address": "0xA6e488aB6d4F14A2556FD240f90E0EB1dfA6064E", "amount": "2500", "note": "test wallet" },
+  { "address": "0xaf97BF44dBE2f298C9BC0A4aD1d62968279606FD", "amount": "2500", "note": "founder test wallet" }
 ]
