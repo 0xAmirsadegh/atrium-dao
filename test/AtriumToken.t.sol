@@ -63,7 +63,7 @@ contract AtriumTokenTest is Test {
         token.transfer(alice, 100 ether);
         vm.prank(alice);
         token.delegate(alice);
-        uint256 then = block.timestamp;
+        uint256 then = vm.getBlockTimestamp();
 
         vm.warp(then + 10);
         vm.prank(alice);
