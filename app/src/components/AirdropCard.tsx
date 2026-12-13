@@ -75,7 +75,7 @@ export function AirdropCard({ ready }: { ready: boolean }) {
           <div>
             <dt>Claimed</dt>
             <dd>
-              {fmt(stats.totalClaimed, 0)} ATR · {stats.claimCount} wallets
+              {fmt(stats.totalClaimed, 0)} ATR · {stats.claimCount} {stats.claimCount === 1 ? "wallet" : "wallets"}
             </dd>
           </div>
           <div>

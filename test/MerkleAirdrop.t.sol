@@ -25,7 +25,8 @@ contract MerkleAirdropTest is Test {
     uint256 internal constant TOTAL = ALICE_AMOUNT + BOB_AMOUNT + CAROL_AMOUNT + DAVE_AMOUNT;
     uint256 internal constant WINDOW = 90 days;
 
-    bytes32 internal constant DELEGATION_TYPEHASH = keccak256("Delegation(address delegatee,uint256 nonce,uint256 expiry)");
+    bytes32 internal constant DELEGATION_TYPEHASH =
+        keccak256("Delegation(address delegatee,uint256 nonce,uint256 expiry)");
 
     bytes32[4] internal leaves;
     bytes32 internal root;

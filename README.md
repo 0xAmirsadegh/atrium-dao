@@ -122,6 +122,18 @@ All contracts are verified on Basescan and Sourcify.
 
 Merkle root: `0xed0da69d71755aa29d7839742051d232ae807f49948b98f1cda2ad9d47b8e2ff` (44 accounts, 97,750 ATR). Claim window closes 90 days after deployment; anything unclaimed can then be swept to the treasury.
 
+### Proposal #1 on-chain: from a new wallet to a treasury payout
+
+A fresh wallet joined through the faucet, claimed its airdrop, passed a proposal and moved 1,000 ATR out of the treasury, in about 15 minutes:
+
+| Step | Transaction |
+|---|---|
+| Claim airdrop + activate votes (one signature) | [`0x32199df2…69ec`](https://sepolia.basescan.org/tx/0x32199df25bd97e5f57138cb673c59e6e76febb76344f74ac1eb59b4ae8c669ec) |
+| Propose "Fund community onboarding" | [`0xdafafe97…9e3b`](https://sepolia.basescan.org/tx/0xdafafe97b040672c52793f2c18a393a9db9487b1ed4836ac70921bfafaa09e3b) |
+| Vote For (4,500 votes, quorum 1,000) | [`0x18f3cc26…b75e`](https://sepolia.basescan.org/tx/0x18f3cc26e07cc781aadc4a64ca67ef1b4c65021402d813d36992ef5c07dbb75e) |
+| Queue in the timelock | [`0xf8d67ab9…4ecf`](https://sepolia.basescan.org/tx/0xf8d67ab97da72f4c313fcb5cde709c4c2360e2e35ca4591ef0a3fa4800434ecf) |
+| Execute: 1,000 ATR from the timelock to the recipient | [`0x7ce63fd7…3f95`](https://sepolia.basescan.org/tx/0x7ce63fd73935b617ae24d25d5bd7fead237bfc1890d9c56af5b3be1ce5ae3f95) |
+
 ## Security notes
 
 - Built on audited OpenZeppelin 5 governance modules (`Governor`, `GovernorTimelockControl`, `GovernorStorage`, `TimelockController`, `ERC20Votes`, `MerkleProof`).

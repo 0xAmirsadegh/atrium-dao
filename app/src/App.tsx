@@ -57,6 +57,7 @@ export default function App() {
 
       <main>
         <section className="hero">
+          <HeroArt />
           <p className="eyebrow">DAO governance · Live demo on Base Sepolia</p>
           <h1>
             A treasury,
@@ -245,5 +246,31 @@ export default function App() {
         </p>
       </footer>
     </div>
+  );
+}
+
+/** Nested arches: the Atrium mark, drawn as a colonnade receding into the page. */
+function HeroArt() {
+  const widths = [380, 300, 224, 152, 84];
+  return (
+    <svg className="hero-art" viewBox="0 0 420 400" aria-hidden="true">
+      {widths.map((w, i) => {
+        const h = 0.95 * w + 20;
+        const x0 = 210 - w / 2;
+        const spring = 390 - h + w / 2;
+        const inner = i === widths.length - 1;
+        return (
+          <path
+            key={w}
+            d={`M${x0} 390V${spring}A${w / 2} ${w / 2} 0 0 1 ${x0 + w} ${spring}V390`}
+            fill={inner ? "var(--cobalt)" : "none"}
+            stroke="var(--cobalt)"
+            strokeWidth={2}
+            opacity={[0.22, 0.38, 0.55, 0.75, 1][i]}
+          />
+        );
+      })}
+      <path d="M0 390H420" stroke="var(--ink)" strokeWidth={2} />
+    </svg>
   );
 }
