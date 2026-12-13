@@ -144,6 +144,15 @@ export function AirdropCard({ ready }: { ready: boolean }) {
               </>
             )}
             <TxStatus tx={tx} signingText="Sign the delegation, then confirm the claim…" doneText="Claimed, with voting power active." />
+            {isMe && member.airdropClaimed && !tx.hash && (
+              member.selfDelegated ? (
+                <p className="tx tx-ok">Voting power active: {fmt(member.votes, 0)} votes, delegated to yourself.</p>
+              ) : member.delegate && !/^0x0{40}$/.test(member.delegate) ? (
+                <p className="tx tx-ok">Votes delegated to {shortAddress(member.delegate)}, who votes with them.</p>
+              ) : (
+                <p className="muted small">Votes not active yet: delegate in the Join card to start voting.</p>
+              )
+            )}
           </div>
         )}
       </article>
